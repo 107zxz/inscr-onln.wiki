@@ -2,6 +2,12 @@ Welcome to the inscr-onln wiki!
 
 
 # Credits
+
+## Code contributions:
+Mr. Egg
+Mouthless Stoat
+LenaKotik
+
 ## Bug Reports:
 - BotBlazing (itch.io)
 - Cardboard (itch.io)
